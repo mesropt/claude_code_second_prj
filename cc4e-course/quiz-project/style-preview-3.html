@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 3 — Bold & Dramatic</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Syne', sans-serif;
+    background: #0a0a0a;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: #111111;
+    border-radius: 2px;
+    padding: 56px 48px;
+    max-width: 560px;
+    width: 100%;
+    border: 1px solid #222;
+    position: relative;
+    overflow: hidden;
+  }
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6);
+  }
+  .meta {
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #4b5563;
+    margin-bottom: 16px;
+    font-weight: 700;
+  }
+  .progress {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 48px;
+  }
+  .seg {
+    height: 3px;
+    flex: 1;
+    background: #1f1f1f;
+    border-radius: 1px;
+  }
+  .seg.on { background: #f59e0b; }
+  h1 {
+    font-size: 30px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 40px;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+  }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .option {
+    background: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    border-radius: 2px;
+    padding: 18px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #9ca3af;
+    cursor: pointer;
+    transition: all 0.15s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .option:hover {
+    border-color: #f59e0b;
+    color: #f59e0b;
+    background: #1f1a0a;
+  }
+  .num {
+    font-size: 11px;
+    color: #374151;
+    min-width: 20px;
+  }
+  .option:hover .num { color: #f59e0b; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="meta">Question 02 / 05</div>
+    <div class="progress">
+      <div class="seg on"></div>
+      <div class="seg on"></div>
+      <div class="seg"></div>
+      <div class="seg"></div>
+      <div class="seg"></div>
+    </div>
+    <h1>Saturday morning. What's the move?</h1>
+    <div class="options">
+      <div class="option"><span class="num">A</span> Hike somewhere new. No plan.</div>
+      <div class="option"><span class="num">B</span> Pajamas. Book. Don't talk to me.</div>
+      <div class="option"><span class="num">C</span> Brunch. Friends. Loud table.</div>
+      <div class="option"><span class="num">D</span> Museum. Gallery. Good espresso.</div>
+    </div>
+  </div>
+</body>
+</html>

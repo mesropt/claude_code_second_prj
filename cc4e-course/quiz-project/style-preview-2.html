@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 2 — Minimal & Clean</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #fafafa;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: white;
+    border-radius: 4px;
+    padding: 56px 48px;
+    max-width: 520px;
+    width: 100%;
+    border: 1px solid #e5e7eb;
+  }
+  .meta {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #9ca3af;
+    margin-bottom: 40px;
+    font-weight: 500;
+  }
+  .progress-bar {
+    height: 2px;
+    background: #f3f4f6;
+    margin-bottom: 48px;
+    border-radius: 1px;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 40%;
+    background: #111827;
+    border-radius: 1px;
+  }
+  h1 {
+    font-size: 22px;
+    font-weight: 400;
+    color: #111827;
+    margin-bottom: 40px;
+    line-height: 1.6;
+    letter-spacing: -0.3px;
+  }
+  .options { display: flex; flex-direction: column; gap: 2px; }
+  .option {
+    padding: 18px 0;
+    font-size: 15px;
+    font-weight: 400;
+    color: #374151;
+    cursor: pointer;
+    border-bottom: 1px solid #f3f4f6;
+    transition: color 0.1s;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .option:hover { color: #111827; }
+  .option:hover .arrow { opacity: 1; }
+  .arrow { opacity: 0; font-size: 18px; color: #111827; transition: opacity 0.1s; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="meta">Coffee Personality Quiz</div>
+    <div class="progress-bar"><div class="progress-fill"></div></div>
+    <h1>It's Saturday morning. What does your ideal weekend look like?</h1>
+    <div class="options">
+      <div class="option"><span>Hiking somewhere I've never been</span><span class="arrow">→</span></div>
+      <div class="option"><span>Still in pajamas, book in hand</span><span class="arrow">→</span></div>
+      <div class="option"><span>Brunch with friends, long table, good food</span><span class="arrow">→</span></div>
+      <div class="option"><span>A museum, gallery, or coffee shop with good beans</span><span class="arrow">→</span></div>
+    </div>
+  </div>
+</body>
+</html>
